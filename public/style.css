@@ -1,0 +1,81 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: sans-serif;
+  }
+  
+  body {
+    background: #383737;
+    padding: 3px;
+    color: #3a3737;
+    max-width: 600px;
+    margin: auto;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 50px;
+    color: #ffffff;
+  }
+  
+  h2 {
+    margin-top: 50px;
+    margin-bottom: 15px;
+    color: #ffffff;
+    border-bottom: 2px solid #ffffff;
+    padding-bottom: 5px;
+    font-weight: 60;
+  }
+  
+  input#name,
+  input#email {
+    display: block;
+    width: 100%;
+    padding: 10px 10px;
+    margin-bottom: 16px;
+    border: 2.8px solid #000000;
+    border-radius: 10px;
+    font-size: 16px;
+    transition: border-color 0.3s ease;
+  }
+  
+  input#name:focus,
+  input#email:focus {
+    border-color: #eb0f0f;
+    outline: none;
+    box-shadow: 0 0 8px rgba(204, 4, 4, 0.4);
+  }
+  
+  button {
+    background-color: #000000;
+    color: white;
+    padding: 12px 20px;
+    font-size: 16px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    width: 100%;
+  }
+  
+  button:hover {
+    background-color: #850303;
+  }
+
+  #userList {
+    list-style-type: none;
+    margin-top: 30px;
+    padding-left: 0;
+  }
+  
+  #userList li {
+    background-color: #ffffff;
+    padding: 20px 10px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 1px 4px rgba(255, 255, 255, 0.08);
+    font-size: 19px;
+    color: #000000;
+  }
+  
